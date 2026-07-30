@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trilingual Roadmap | ST 1st Year</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        body { font-family: 'Helvetica Neue', Arial, sans-serif; }
+        .fade-in { animation: fadeIn 0.3s ease-in-out; }
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 min-h-screen">
+
+    <!-- Navigation -->
+    <nav class="bg-blue-900 text-white shadow-lg">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="flex justify-between items-center py-4">
+                <div class="font-bold text-xl tracking-wider">
+                    <i class="fas fa-globe-asia mr-2"></i> Trilingual Roadmap
+                </div>
+                <div class="text-sm bg-blue-800 px-3 py-1 rounded-full">
+                    APU ST1 / Route A
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Container -->
+    <div class="max-w-6xl mx-auto px-4 py-8">
+        
+        <!-- Tabs -->
+        <div class="border-b border-gray-200 mb-8">
+            <nav class="-mb-px flex space-x-8" aria-label="Tabs">
+                <button id="btn-overview" onclick="showTab('overview')" class="tab-btn border-blue-600 text-blue-600 whitespace-nowrap py-4 px-1 border-b-2 font-medium text-sm">
+                    <i class="fas fa-chart-line mr-2"></i> Overview
+                </button>
+                <button id="btn-timeline" onclick="showTab('timeline')" class="tab-btn border-transparent text-gray-500 hover:text-gray-700 hover:border-gray-300 whitespace-nowrap py-4 px-1 border-b-2 font-medium text-sm">
+                    <i class="fas fa-calendar-alt mr-2"></i> Master Timeline
+                </button>
+                <button id="btn-schedule" onclick="showTab('schedule')" class="tab-btn border-transparent text-gray-500 hover:text-gray-700 hover:border-gray-300 whitespace-nowrap py-4 px-1 border-b-2 font-medium text-sm">
+                    <i class="fas fa-clock mr-2"></i> Daily Schedule
+                </button>
+                <button id="btn-timer" onclick="showTab('timer')" class="tab-btn border-transparent text-gray-500 hover:text-gray-700 hover:border-gray-300 whitespace-nowrap py-4 px-1 border-b-2 font-medium text-sm">
+                    <i class="fas fa-stopwatch mr-2"></i> Study Timer
+                </button>
+            </nav>
+        </div>
+
+        <!-- Tab 1: Overview -->
+        <div id="overview" class="tab-content fade-in">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- English Goals -->
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                    <h2 class="text-lg font-bold text-blue-800 mb-4 border-b pb-2">English Strategy (A1 → IELTS 5.5)</h2>
+                    <ul class="space-y-3 text-sm">
+                        <li><i class="fas fa-bullseye text-red-500 w-5"></i> <strong>Target:</strong> IELTS 5.5 (英語中級免除)</li>
+                        <li><i class="fas fa-book text-blue-500 w-5"></i> <strong>Core Materials:</strong> DUO 3.0, ELLLO</li>
+                        <li><i class="fas fa-university text-gray-500 w-5"></i> <strong>APU System:</strong> 2セメスターで準中級＋BOOSTプログラム受講。</li>
+                        <li><i class="fas fa-lightbulb text-yellow-500 w-5"></i> <strong>Tactic:</strong> 夏は基礎構築に留め、秋からBOOSTでスコアメイク。</li>
+                    </ul>
+                </div>
+                <!-- Korean Goals -->
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                    <h2 class="text-lg font-bold text-blue-800 mb-4 border-b pb-2">Korean Strategy (ハングルのみ → 中上級)</h2>
+                    <ul class="space-y-3 text-sm">
+                        <li><i class="fas fa-bullseye text-red-500 w-5"></i> <strong>Target:</strong> ハン検4級 (11月) → TOPIK 3/4級 (4月)</li>
+                        <li><i class="fas fa-book text-blue-500 w-5"></i> <strong>Core Materials:</strong> できる韓国語 初級Ⅰ・Ⅱ、単語帳</li>
+                        <li><i class="fas fa-plane-departure text-green-500 w-5"></i> <strong>APU System:</strong> AP言語イマージョン (春休み)、フィールド・スタディ (夏)</li>
+                        <li><i class="fas fa-lightbulb text-yellow-500 w-5"></i> <strong>Tactic:</strong> 夏で基礎を爆速で終わらせ、秋に免除申請。春に現地実践。</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tab 2: Timeline -->
+        <div id="timeline" class="tab-content hidden fade-in">
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                <div class="relative border-l-2 border-blue-200 ml-3">
+                    
+                    <!-- Event 1 -->
+                    <div class="mb-8 ml-6">
+                        <span class="absolute flex items-center justify-center w-6 h-6 bg-blue-600 rounded-full -left-3 ring-4 ring-white text-white text-xs"><i class="fas fa-sun"></i></span>
+                        <h3 class="font-bold text-lg text-gray-900">2026年 8月〜9月 (夏休み)</h3>
+                        <p class="text-sm text-blue-600 font-semibold mb-1">基礎構築と飛び級準備</p>
+                        <p class="text-gray-600 text-sm mt-2">・8/4〜8/17 免許合宿（隙間時間でDUO音声と単語帳）<br>・「できる韓国語」初級完走<br>・【出願】秋季ハングル能力検定</p>
+                    </div>
+
+                    <!-- Event 2 -->
+                    <div class="mb-8 ml-6">
+                        <span class="absolute flex items-center justify-center w-6 h-6 bg-blue-600 rounded-full -left-3 ring-4 ring-white text-white text-xs"><i class="fas fa-leaf"></i></span>
+                        <h3 class="font-bold text-lg text-gray-900">2026年 10月〜2027年 1月 (2セメスター)</h3>
+                        <p class="text-sm text-blue-600 font-semibold mb-1">BOOST受講と韓国語初級突破</p>
+                        <p class="text-gray-600 text-sm mt-2">・英語準中級 ＋ BOOSTプログラム受講<br>・【試験】11/8 第66回 ハングル能力検定 (目標: 4級)<br>・【出願】AP言語イマージョン（春休み）、春季TOPIK、韓国語Ⅰ・Ⅱ履修免除</p>
+                    </div>
+
+                    <!-- Event 3 -->
+                    <div class="mb-8 ml-6">
+                        <span class="absolute flex items-center justify-center w-6 h-6 bg-orange-500 rounded-full -left-3 ring-4 ring-white text-white text-xs"><i class="fas fa-plane"></i></span>
+                        <h3 class="font-bold text-lg text-gray-900">2027年 2月〜3月 (春休み)</h3>
+                        <p class="text-sm text-blue-600 font-semibold mb-1">イマージョンとIELTSスコアメイク</p>
+                        <p class="text-gray-600 text-sm mt-2">・【渡航】AP言語イマージョン (韓国・ソウル)<br>・BOOST 春休み集中講座<br>・【試験】CD-IELTS受験 (目標: 5.5)</p>
+                    </div>
+
+                    <!-- Event 4 -->
+                    <div class="mb-8 ml-6">
+                        <span class="absolute flex items-center justify-center w-6 h-6 bg-blue-600 rounded-full -left-3 ring-4 ring-white text-white text-xs"><i class="fas fa-seedling"></i></span>
+                        <h3 class="font-bold text-lg text-gray-900">2027年 4月〜7月 (3セメスター)</h3>
+                        <p class="text-sm text-blue-600 font-semibold mb-1">トリリンガル運用開始</p>
+                        <p class="text-gray-600 text-sm mt-2">・【試験】4月中旬 第111回 TOPIK (目標: 3/4級)<br>・韓国語Ⅲ 履修開始<br>・ST専門科目、Language in Action等の追加履修<br>・【出願】夏期フィールド・スタディ（韓国）</p>
+                    </div>
+
+                    <!-- Event 5 -->
+                    <div class="ml-6">
+                        <span class="absolute flex items-center justify-center w-6 h-6 bg-green-500 rounded-full -left-3 ring-4 ring-white text-white text-xs"><i class="fas fa-flag-checkered"></i></span>
+                        <h3 class="font-bold text-lg text-gray-900">2027年 8月〜9月 (夏休み)</h3>
+                        <p class="text-sm text-blue-600 font-semibold mb-1">専門領域での言語実践</p>
+                        <p class="text-gray-600 text-sm mt-2">・【渡航】フィールド・スタディ (韓国)<br>・サステイナビリティ観光の視点で現地調査</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tab 3: Daily Schedule & Tasks -->
+        <div id="schedule" class="tab-content hidden fade-in">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                
+                <!-- Schedules -->
+                <div class="space-y-6">
+                    <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                        <h3 class="font-bold text-lg mb-4"><i class="fas fa-sun text-orange-400 mr-2"></i> 夏休みスケジュール (1日5〜6h)</h3>
+                        <table class="w-full text-sm text-left">
+                            <tbody>
+                                <tr class="border-b"><td class="py-2 font-mono text-gray-500 w-24">08:00</td><td class="py-2 font-bold">英語 (1.5h)</td></tr>
+                                <tr><td></td><td class="pb-3 text-gray-600">DUO 3.0 構文理解・音声化 / ELLLO リスニング</td></tr>
+                                <tr class="border-b"><td class="py-2 font-mono text-gray-500">10:00</td><td class="py-2 font-bold">韓国語 (3.5h - 4.5h)</td></tr>
+                                <tr><td></td><td class="pb-3 text-gray-600">できる韓国語 進める / 単語帳・過去問</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                        <h3 class="font-bold text-lg mb-4"><i class="fas fa-leaf text-green-500 mr-2"></i> 秋セメスター スケジュール</h3>
+                        <table class="w-full text-sm text-left">
+                            <tbody>
+                                <tr class="border-b"><td class="py-2 font-mono text-gray-500 w-24">06:00</td><td class="py-2 font-bold">朝の語学ルーティン (1.5h)</td></tr>
+                                <tr><td></td><td class="pb-3 text-gray-600">DUO シャドーイング / ハン検4級 過去問演習</td></tr>
+                                <tr class="border-b"><td class="py-2 font-mono text-gray-500">09:00</td><td class="py-2 font-bold">大学授業・BOOST</td></tr>
+                                <tr><td></td><td class="pb-3 text-gray-600">空きコマはAPUライブラリーで自習</td></tr>
+                                <tr class="border-b"><td class="py-2 font-mono text-gray-500">22:00</td><td class="py-2 font-bold">予備・復習 (1h)</td></tr>
+                                <tr><td></td><td class="pb-3 text-gray-600">1日の総括、翌日のスケジュール確認</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Taobao To-Do List -->
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                    <h3 class="font-bold text-lg mb-4 text-blue-800"><i class="fas fa-tasks mr-2"></i> Taobao (Daily To-Do)</h3>
+                    <p class="text-xs text-gray-500 mb-4">チェック状態はブラウザに保存されます。</p>
+                    
+                    <div class="space-y-3">
+                        <label class="flex items-center space-x-3 p-2 hover:bg-gray-50 rounded cursor-pointer">
+                            <input type="checkbox" id="task1" class="task-checkbox h-5 w-5 text-blue-600 rounded border-gray-300" onchange="saveTask('task1')">
+                            <span class="text-sm font-medium">DUO 3.0 例文精読＆シャドーイング</span>
+                        </label>
+                        <label class="flex items-center space-x-3 p-2 hover:bg-gray-50 rounded cursor-pointer">
+                            <input type="checkbox" id="task2" class="task-checkbox h-5 w-5 text-blue-600 rounded border-gray-300" onchange="saveTask('task2')">
+                            <span class="text-sm font-medium">ELLLO リスニング (3エピソード)</span>
+                        </label>
+                        <label class="flex items-center space-x-3 p-2 hover:bg-gray-50 rounded cursor-pointer">
+                            <input type="checkbox" id="task3" class="task-checkbox h-5 w-5 text-blue-600 rounded border-gray-300" onchange="saveTask('task3')">
+                            <span class="text-sm font-medium">できる韓国語 1〜2課進める</span>
+                        </label>
+                        <label class="flex items-center space-x-3 p-2 hover:bg-gray-50 rounded cursor-pointer">
+                            <input type="checkbox" id="task4" class="task-checkbox h-5 w-5 text-blue-600 rounded border-gray-300" onchange="saveTask('task4')">
+                            <span class="text-sm font-medium">韓国語 単語帳 周回</span>
+                        </label>
+                        <div class="pt-4 mt-4 border-t border-gray-100">
+                            <button onclick="resetTasks()" class="text-xs text-red-500 hover:text-red-700 font-medium"><i class="fas fa-undo mr-1"></i> チェックをリセット</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Tab 4: Timer -->
+        <div id="timer" class="tab-content hidden fade-in">
+            <div class="max-w-md mx-auto bg-white p-8 rounded-xl shadow-sm border border-gray-100 text-center">
+                <h3 class="font-bold text-xl mb-2 text-gray-800">Focus Timer</h3>
+                <p class="text-gray-500 text-sm mb-8">Set your language study blocks.</p>
+                
+                <div id="time-display" class="text-6xl font-mono font-bold text-blue-900 mb-8 tracking-wider">
+                    25:00
+                </div>
+                
+                <div class="flex justify-center space-x-4 mb-6">
+                    <button onclick="setTimer(25)" class="px-4 py-2 bg-gray-100 hover:bg-gray-200 rounded text-sm font-medium">25 Min</button>
+                    <button onclick="setTimer(50)" class="px-4 py-2 bg-gray-100 hover:bg-gray-200 rounded text-sm font-medium">50 Min</button>
+                    <button onclick="setTimer(5)" class="px-4 py-2 bg-gray-100 hover:bg-gray-200 rounded text-sm font-medium">5 Min Break</button>
+                </div>
+                
+                <div class="flex justify-center space-x-4">
+                    <button onclick="startTimer()" class="px-6 py-3 bg-blue-600 hover:bg-blue-700 text-white rounded-lg font-bold shadow-sm transition"><i class="fas fa-play mr-2"></i> Start</button>
+                    <button onclick="pauseTimer()" class="px-6 py-3 bg-orange-500 hover:bg-orange-600 text-white rounded-lg font-bold shadow-sm transition"><i class="fas fa-pause mr-2"></i> Pause</button>
+                    <button onclick="resetTimer()" class="px-6 py-3 bg-gray-800 hover:bg-gray-900 text-white rounded-lg font-bold shadow-sm transition"><i class="fas fa-redo mr-2"></i> Reset</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Scripts -->
+    <script>
+        // Tab Navigation
+        function showTab(tabId) {
+            document.querySelectorAll('.tab-content').forEach(el => el.classList.add('hidden'));
+            document.querySelectorAll('.tab-btn').forEach(el => {
+                el.classList.remove('border-blue-600', 'text-blue-600');
+                el.classList.add('border-transparent', 'text-gray-500');
+            });
+            document.getElementById(tabId).classList.remove('hidden');
+            document.getElementById('btn-' + tabId).classList.remove('border-transparent', 'text-gray-500');
+            document.getElementById('btn-' + tabId).classList.add('border-blue-600', 'text-blue-600');
+        }
+
+        // To-Do List (LocalStorage)
+        function saveTask(taskId) {
+            const isChecked = document.getElementById(taskId).checked;
+            localStorage.setItem(taskId, isChecked);
+        }
+        function loadTasks() {
+            document.querySelectorAll('.task-checkbox').forEach(el => {
+                if (localStorage.getItem(el.id) === 'true') {
+                    el.checked = true;
+                }
+            });
+        }
+        function resetTasks() {
+            document.querySelectorAll('.task-checkbox').forEach(el => {
+                el.checked = false;
+                localStorage.setItem(el.id, 'false');
+            });
+        }
+        window.addEventListener('DOMContentLoaded', loadTasks);
+
+        // Timer Logic
+        let timerInterval;
+        let timeLeft = 25 * 60;
+        let isRunning = false;
+
+        function updateDisplay() {
+            let m = Math.floor(timeLeft / 60);
+            let s = timeLeft % 60;
+            document.getElementById('time-display').innerText = 
+                (m < 10 ? "0" + m : m) + ":" + (s < 10 ? "0" + s : s);
+        }
+
+        function setTimer(minutes) {
+            pauseTimer();
+            timeLeft = minutes * 60;
+            updateDisplay();
+        }
+
+        function startTimer() {
+            if (isRunning) return;
+            isRunning = true;
+            timerInterval = setInterval(() => {
+                if (timeLeft > 0) {
+                    timeLeft--;
+                    updateDisplay();
+                } else {
+                    pauseTimer();
+                    alert("Time is up!");
+                }
+            }, 1000);
+        }
+
+        function pauseTimer() {
+            isRunning = false;
+            clearInterval(timerInterval);
+        }
+
+        function resetTimer() {
+            pauseTimer();
+            setTimer(25);
+        }
+    </script>
+</body>
+</html>
